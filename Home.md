@@ -1,1 +1,1 @@
-Welcome to the serverino wiki!
+Navigate the wiki using the right column.
