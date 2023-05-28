@@ -15,4 +15,16 @@ Also:
 void route_example(Request r, Output o) { o ~= "Hello!"; }
 ```
 
+Multiple ```@route```:
+
+```d
+@endpoint 
+@route!(request => request.get.read("name") == "Andrea") // for example /uri?name=Andrea ...
+@route!(request => request.get.read("name") == "Ferhat") // .. and also /uri?name=Ferhat
+void with_name(const Request r, Output o)
+{
+   //
+}
+```
+
 
