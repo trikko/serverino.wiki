@@ -11,7 +11,7 @@ Also:
 ```d
 // run this for every url that ends with ".html"
 // typeof(r) == Request
-@endpoint @route!(r => r.uri.endsWith(".html")) 
+@endpoint @route!(r => r.path.endsWith(".html")) 
 void route_example(Request r, Output o) { o ~= "Hello!"; }
 ```
 
