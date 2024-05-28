@@ -21,7 +21,7 @@ Of course you can filter urls:
 void require_auth(Request r, Output o)
 {
 	// auth required only for url starting with /private/
-	if (!r.uri.startsWith("/private/")) return;
+	if (!r.path.startsWith("/private/")) return;
 
 	// return 401 if not authorized. 
 	// If it's ok, it will continue running next @endpoint
